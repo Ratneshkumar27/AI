@@ -1,0 +1,68 @@
+* {
+    box-sizing: border-box;
+       overflow-y:auto;
+}
+:root{
+  --primary-color:#0dcad0;
+  --secondary-color:#f5960b;
+  --bg-color:#ffffff;
+  --text-color:#2d3748;
+  --border-color:#e2e8f0;
+}
+.message-box{
+  width:min(350px,90vw);
+  z-index:1055;
+  overflow-y: auto;
+  border-radius: 2rem;
+  background:rgba(255,255,255,10) ;
+  margin-bottom:50px;
+  margin-left: 75px;
+  height:80vh;
+
+
+}
+.card{
+    height: 100%;
+   
+}
+.meaasage-header{
+  background-color: var(--secondary-color);
+  color: var(--bg-color)
+}
+.fa-robot{
+  background-color:var(--primary-color);
+  border-radius: .5rem;
+}
+.message-chat{
+  background-color: var(--secondary-color);
+  color:var(--bg-color);
+}
+.input-group{
+ background-color:var(--primary-color);
+}
+.card-footer{
+   background-color:var(--primary-color);
+}
+.btn-message{
+    background-color:var(--secondary-color);
+}
+body{
+  margin-left: -10px;
+}
+.chat-toggle {
+  background-color: white;
+  /*animation: blinkEffect 2s infinite;*/
+  border:#e2e8f0;
+  background-color: var( --primary-color);
+  border-radius:.5px;
+  margin-bottom: 75px;
+  margin-left: 50px;
+}
+.chat-toggle i{
+    animation: blinkEffect 2s infinite;
+}
+@keyframes blinkEffect{
+    0% { opacity: 1; }
+  50% { opacity: 0; }
+  100% { opacity: 1; }
+}
